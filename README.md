@@ -2,7 +2,9 @@
 
 A dark Omarchy theme inspired by a Scandinavian morning. Slate-blue surfaces and pale text pick up the mist over the lake, while apricot accents echo the lamps on a weathered research antenna.
 
-![A bus shelter beside a Swedish lake at dawn, with a rust-orange research antenna beyond the wet road](backgrounds/01-survey-station.jpg)
+![Frostline Morning wallpaper with a terminal mockup showing normal text, selected text and terminal colors](preview.png)
+
+[View the wallpaper](backgrounds/01-survey-station.jpg)
 
 ## Install
 
